@@ -1,0 +1,95 @@
+/* Estilos Básicos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+/* Estilos para a seção de Formação Acadêmica */
+.formacao {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+/* Estilos para o Cabeçalho */
+header {
+    .header {
+        background-color: #4285f4; 
+        padding: 20px;
+        text-align: center;
+      }
+      
+      .header h1 {
+        color: white; 
+        margin-bottom: 10px;
+      }
+      
+      .nav-links {
+        display: flex; 
+        justify-content: center; 
+        gap: 20px; 
+      }
+      
+      .nav-links a {
+        text-decoration: none; 
+        color: white; 
+        font-size: 18px; 
+        padding: 5px 10px; 
+        border-radius: 5px; 
+        transition: background-color 0.3s ease, color 0.3s ease; 
+      }
+      
+      .nav-links a:hover {
+        background-color: #ffeb3b; 
+        color: #000; 
+      }
+    }
+
+/* Estilos para a lista de formação */
+.formacao ul {
+    list-style: none;
+    padding: 0;
+}
+
+.formacao li {
+    margin-bottom: 20px;
+}
+
+.formacao h3 {
+    font-size: 1.4em;
+    margin-bottom: 5px;
+    color: #4a90e2;
+}
+
+.formacao p {
+    font-size: 1.1em;
+    margin-bottom: 5px;
+    color: #666;
+}
+
+/* Estilos para links na seção de formação */
+.formacao .link {
+    text-decoration: none;
+    color: #4a90e2;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.formacao .link:hover {
+    color: #357ab8;
+}
+
+/* Estilos para o Rodapé */
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #4a90e2;
+    color: #fff;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
